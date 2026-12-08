@@ -217,5 +217,9 @@ void assert_failed(uint8_t *file, uint32_t line)
 ## OUTPUT
 <img width="619" height="631" alt="image" src="https://github.com/user-attachments/assets/16d98235-c479-49fe-b583-a643b0bcddda" />
 
+
+
+
+
 ## RESULT
 The push button was successfully interfaced with the STM32 microcontroller. The LED connected to PA5 turned ON when the push button connected to PA0 was pressed (logic HIGH) and turned OFF when the push button was released (logic LOW).
